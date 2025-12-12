@@ -1,0 +1,10 @@
+
+PyPDF2
+python-docx
+fastapi
+uvicorn
+openai
+chromadb
+streamlit
+plotly
+requests

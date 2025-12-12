@@ -1,0 +1,18 @@
+# Python virtual env
+.venv/
+
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local data and indexes (not source code)
+data/resumes.db
+data/resumes/
+chroma/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
